@@ -1,2 +1,2 @@
-** Getting Started with MinGW and Eclipse
+**Getting Started with MinGW and Eclipse**
 
