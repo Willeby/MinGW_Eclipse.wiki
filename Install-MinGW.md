@@ -7,5 +7,7 @@ MinGW-Get is a guided tool to install the necessary packages. Launch the executa
 * mingw32gcc-g++
 * msys-base  
 
+Add `C:\MinGW\bin` and `C:\MinGW\msys\1.0\bin` to the system environment variables.
+
 Test if the compiler is functional in the console with:  
-`C:\MinGW\bin>gcc --version`
+`C:\>gcc --version`
